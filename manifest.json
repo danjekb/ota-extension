@@ -1,10 +1,23 @@
 {
   "name": "ota-downloader",
   "title": "OTA Downloader (BBK / OPPO / Realme / OnePlus)",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "scripts": [
     {
       "event": "onResolve",
+      "match": {
+        "urls": [
+          "*://*.allawnfs.com/*",
+          "*://*.bbk.com/*",
+          "*://*.oppo.com/*",
+          "*://*.realme.com/*",
+          "*://*.oneplus.com/*"
+        ]
+      },
+      "entry": "index.js"
+    },
+    {
+      "event": "onError",
       "match": {
         "urls": [
           "*://*.allawnfs.com/*",
