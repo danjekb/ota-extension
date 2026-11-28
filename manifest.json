@@ -1,0 +1,34 @@
+{
+  "name": "ota-downloader",
+  "title": "OTA Downloader (BBK / OPPO / Realme / OnePlus)",
+  "version": "1.0.0",
+  "scripts": [
+    {
+      "event": "onResolve",
+      "match": {
+        "urls": [
+          "*://*.allawnfs.com/*",
+          "*://*.bbk.com/*",
+          "*://*.oppo.com/*",
+          "*://*.realme.com/*",
+          "*://*.oneplus.com/*"
+        ]
+      },
+      "entry": "index.js"
+    }
+  ],
+  "settings": [
+    {
+      "name": "userAgent",
+      "title": "User-Agent",
+      "type": "string",
+      "value": "okhttp/3.12.12"
+    },
+    {
+      "name": "userId",
+      "title": "User-ID header",
+      "type": "string",
+      "value": "oplus-ota|16002018"
+    }
+  ]
+}
